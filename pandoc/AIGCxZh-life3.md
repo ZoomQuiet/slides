@@ -250,6 +250,24 @@ Fabric/Cello/...
 >- 200 多篇技术论文的作者，从认知系统物理学到精确宇宙学和现实的终极本质..
 >- 有效利他主义运动的支持者
 
+## 迈克斯·泰格马克
+> FLI 联合创始人,董事
+
+>- Future of Life Institute **生命未来**研究所
+>- 瑞典裔美国物理学家、宇宙学家和机器学习研究员
+>- 麻省理工学院教授和基础问题研究所的科学主任
+>- 200 多篇技术论文的作者，从认知系统物理学到精确宇宙学和现实的终极本质..
+>- 有效利他主义运动的支持者
+
+## 迈克斯·泰格马克
+> FLI 联合创始人,董事
+
+>- Future of Life Institute **生命未来**研究所
+>- 瑞典裔美国物理学家、宇宙学家和机器学习研究员
+>- 麻省理工学院教授和基础问题研究所的科学主任
+>- 200 多篇技术论文的作者，从认知系统物理学到精确宇宙学和现实的终极本质..
+>- 有效利他主义运动的支持者
+
 ## TED
 > Scientist, author  科学家、作家
 
@@ -310,7 +328,7 @@ Fabric/Cello/...
 >- 赛博朋克 Cyberpunk ~ "高科技,低生活"
 >- ...
 
-## ## C2:智能何来?
+## C2:智能何来?
 ![人类能力地形](https://ipic.zoomquiet.top/2023-12-12-l3-sealevel-ai.jpg)
 
 
@@ -647,7 +665,7 @@ Musk 赞助 1000万$
 ## 幻灯
 > NOT PPT
 
-[slides.zoomquiet.io/AIGCxZh-life3](http://slides.zoomquiet.io/AIGCxZh-life3.html)
+[slides.101.camp/AIGCxZh-life3](http://slides.101.camp/AIGCxZh-life3.html)
 
 ## 是也乎
 - 250513 re-pub. slides.zoomquiet.io 

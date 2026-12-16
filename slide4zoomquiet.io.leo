@@ -16,7 +16,8 @@
 <v t="zoomq.20231211205711.1"><vh>@auto AIGCxZh2life3.md</vh></v>
 </v>
 <v t="zoomq.20230511212243.1"><vh>Chaos42</vh>
-<v t="zoomq.20261012223326.1"><vh>@auto base4opc.md</vh></v>
+<v t="zoomq.20261216194034.1"><vh>@auto CNPC1tools.md</vh></v>
+<v t="zoomq.20261216200731.1"><vh>@auto base4opc.md</vh></v>
 <v t="zoomq.20250805112853.1"><vh>@auto web3cryptcoin101.md</vh></v>
 <v t="zoomq.20231211205711.1"></v>
 <v t="zoomq.20230511211522.1"></v>
@@ -78,21 +79,21 @@
 <v t="zoomq.20220612212104.6273"><vh>@auto d0d6ch.md</vh></v>
 <v t="zoomq.20220612212104.6287"><vh>@auto d0d7ch.md</vh></v>
 </v>
-<v t="zoomq.20261015202720.1"><vh>QPythoniCamp</vh>
-<v t="zoomq.20261015202720.2"><vh>@auto QPicoCar_mov101.md</vh></v>
-<v t="zoomq.20261015202720.39"><vh>@auto QPyCamp109.md</vh></v>
-<v t="zoomq.20261015202720.60"><vh>@auto QPyCamp108.md</vh></v>
-<v t="zoomq.20261015202720.81"><vh>@auto QPyCamp107.md</vh></v>
-<v t="zoomq.20261015202720.100"><vh>@auto QPyCamp106.md</vh></v>
-<v t="zoomq.20261015202720.118"><vh>@auto QPyCamp105.md</vh></v>
-<v t="zoomq.20261015202720.136"><vh>@auto QPyCamp104.md</vh></v>
-<v t="zoomq.20261015202720.153"><vh>@auto QPyCamp103.md</vh></v>
-<v t="zoomq.20261015202720.170"><vh>@auto QPyCamp102.md</vh></v>
-<v t="zoomq.20261015202720.187"><vh>@auto QPyCamp101.md</vh></v>
-<v t="zoomq.20261015202720.207"><vh>@auto QPyCamp10g.md</vh></v>
+<v t="zoomq.20261106120704.1"><vh>QPythoniCamp</vh>
+<v t="zoomq.20261106120704.2"><vh>@auto QPicoCar_mov101.md</vh></v>
+<v t="zoomq.20261106120704.39"><vh>@auto QPyCamp109.md</vh></v>
+<v t="zoomq.20261106120704.60"><vh>@auto QPyCamp108.md</vh></v>
+<v t="zoomq.20261106120704.81"><vh>@auto QPyCamp107.md</vh></v>
+<v t="zoomq.20261106120704.100"><vh>@auto QPyCamp106.md</vh></v>
+<v t="zoomq.20261106120704.118"><vh>@auto QPyCamp105.md</vh></v>
+<v t="zoomq.20261106120704.136"><vh>@auto QPyCamp104.md</vh></v>
+<v t="zoomq.20261106120704.153"><vh>@auto QPyCamp103.md</vh></v>
+<v t="zoomq.20261106120704.170"><vh>@auto QPyCamp102.md</vh></v>
+<v t="zoomq.20261106120704.187"><vh>@auto QPyCamp101.md</vh></v>
+<v t="zoomq.20261106120704.207"><vh>@auto QPyCamp10g.md</vh></v>
 </v>
-<v t="zoomq.20261015202847.1"><vh>DuouD</vh>
-<v t="zoomq.20261015202847.2"><vh>@auto DUO101.md</vh></v>
+<v t="zoomq.20261106120724.1"><vh>DuouD</vh>
+<v t="zoomq.20261106120724.2"><vh>@auto DUO101.md</vh></v>
 </v>
 <v t="zoomq.20220612212104.3919"><vh>_duw</vh>
 <v t="zoomq.20220612212104.3920"><vh>@auto duw180.md</vh></v>
@@ -264,117 +265,117 @@
 <v t="zoomq.20220612212104.12053"><vh>[953730be](https://gitlab.com/101camp/2py/tasks/commit/953730be9a78e9c62230f8121de20624b8584719)</vh></v>
 </v>
 </v>
-<v t="zoomq.20261015202805.1"><vh>com.QUSEIT</vh>
-<v t="zoomq.20261015202805.2"><vh>DDS2022</vh>
-<v t="zoomq.20261015202805.3"><vh>@auto DDS198.md</vh></v>
-<v t="zoomq.20261015202805.13"><vh>@auto DDS197.md</vh></v>
-<v t="zoomq.20261015202805.23"><vh>@auto DDS196.md</vh></v>
-<v t="zoomq.20261015202805.33"><vh>@auto DDS195.md</vh></v>
-<v t="zoomq.20261015202805.43"><vh>@auto DDS194.md</vh></v>
-<v t="zoomq.20261015202805.53"><vh>@auto DDS193.md</vh></v>
-<v t="zoomq.20261015202805.71"><vh>@auto DDS192.md</vh></v>
-<v t="zoomq.20261015202805.89"><vh>@auto DDS191.md</vh></v>
-<v t="zoomq.20261015202805.107"><vh>@auto DDS190.md</vh></v>
-<v t="zoomq.20261015202805.125"><vh>@auto DDS189.md</vh></v>
-<v t="zoomq.20261015202805.143"><vh>@auto DDS188.md</vh></v>
-<v t="zoomq.20261015202805.161"><vh>@auto DDS187.md</vh></v>
-<v t="zoomq.20261015202805.179"><vh>@auto DDS186.md</vh></v>
-<v t="zoomq.20261015202805.197"><vh>@auto DDS185.md</vh></v>
-<v t="zoomq.20261015202805.215"><vh>@auto DDS184.md</vh></v>
-<v t="zoomq.20261015202805.233"><vh>@auto DDS183.md</vh></v>
-<v t="zoomq.20261015202805.251"><vh>@auto DDS182.md</vh></v>
-<v t="zoomq.20261015202805.269"><vh>@auto DDS181.md</vh></v>
-<v t="zoomq.20261015202805.286"><vh>@auto DDS180.md</vh></v>
-<v t="zoomq.20261015202805.303"><vh>@auto DDS179.md</vh></v>
-<v t="zoomq.20261015202805.320"><vh>@auto DDS178.md</vh></v>
-<v t="zoomq.20261015202805.337"><vh>@auto DDS177.md</vh></v>
-<v t="zoomq.20261015202805.354"><vh>@auto DDS176.md</vh></v>
-<v t="zoomq.20261015202805.370"><vh>@auto DDS175.md</vh></v>
-<v t="zoomq.20261015202805.386"><vh>@auto DDS174.md</vh></v>
-<v t="zoomq.20261015202805.402"><vh>@auto DDS173.md</vh></v>
-<v t="zoomq.20261015202805.416"><vh>@auto DDS172.md</vh></v>
-<v t="zoomq.20261015202805.429"><vh>@auto DDS171.md</vh></v>
-<v t="zoomq.20261015202805.442"><vh>@auto DDS170.md</vh></v>
-<v t="zoomq.20261015202805.454"><vh>@auto DDS169.md</vh></v>
-<v t="zoomq.20261015202805.466"><vh>@auto DDS168.md</vh></v>
-<v t="zoomq.20261015202805.477"><vh>@auto DDS167.md</vh></v>
-<v t="zoomq.20261015202805.488"><vh>@auto DDS166.md</vh></v>
-<v t="zoomq.20261015202805.520"><vh>@auto DDS165.md</vh></v>
-<v t="zoomq.20261015202805.551"><vh>@auto DDS164.md</vh></v>
-<v t="zoomq.20261015202805.583"><vh>@auto DDS163.md</vh></v>
-<v t="zoomq.20261015202805.615"><vh>@auto DDS162.md</vh></v>
-<v t="zoomq.20261015202805.647"><vh>@auto DDS161.md</vh></v>
-<v t="zoomq.20261015202805.677"><vh>@auto DDS160.md</vh></v>
-<v t="zoomq.20261015202805.706"><vh>@auto DDS159.md</vh></v>
-<v t="zoomq.20261015202805.735"><vh>@auto DDS158.md</vh></v>
-<v t="zoomq.20261015202805.764"><vh>@auto DDS157.md</vh></v>
-<v t="zoomq.20261015202805.793"><vh>@auto DDS156.md</vh></v>
-<v t="zoomq.20261015202805.822"><vh>@auto DDS155.md</vh></v>
+<v t="zoomq.20261106120812.1"><vh>com.QUSEIT</vh>
+<v t="zoomq.20261106120812.2"><vh>DDS2022</vh>
+<v t="zoomq.20261106120812.3"><vh>@auto DDS198.md</vh></v>
+<v t="zoomq.20261106120812.13"><vh>@auto DDS197.md</vh></v>
+<v t="zoomq.20261106120812.23"><vh>@auto DDS196.md</vh></v>
+<v t="zoomq.20261106120812.33"><vh>@auto DDS195.md</vh></v>
+<v t="zoomq.20261106120812.43"><vh>@auto DDS194.md</vh></v>
+<v t="zoomq.20261106120812.53"><vh>@auto DDS193.md</vh></v>
+<v t="zoomq.20261106120812.71"><vh>@auto DDS192.md</vh></v>
+<v t="zoomq.20261106120812.89"><vh>@auto DDS191.md</vh></v>
+<v t="zoomq.20261106120812.107"><vh>@auto DDS190.md</vh></v>
+<v t="zoomq.20261106120812.125"><vh>@auto DDS189.md</vh></v>
+<v t="zoomq.20261106120812.143"><vh>@auto DDS188.md</vh></v>
+<v t="zoomq.20261106120812.161"><vh>@auto DDS187.md</vh></v>
+<v t="zoomq.20261106120812.179"><vh>@auto DDS186.md</vh></v>
+<v t="zoomq.20261106120812.197"><vh>@auto DDS185.md</vh></v>
+<v t="zoomq.20261106120812.215"><vh>@auto DDS184.md</vh></v>
+<v t="zoomq.20261106120812.233"><vh>@auto DDS183.md</vh></v>
+<v t="zoomq.20261106120812.251"><vh>@auto DDS182.md</vh></v>
+<v t="zoomq.20261106120812.269"><vh>@auto DDS181.md</vh></v>
+<v t="zoomq.20261106120812.286"><vh>@auto DDS180.md</vh></v>
+<v t="zoomq.20261106120812.303"><vh>@auto DDS179.md</vh></v>
+<v t="zoomq.20261106120812.320"><vh>@auto DDS178.md</vh></v>
+<v t="zoomq.20261106120812.337"><vh>@auto DDS177.md</vh></v>
+<v t="zoomq.20261106120812.354"><vh>@auto DDS176.md</vh></v>
+<v t="zoomq.20261106120812.370"><vh>@auto DDS175.md</vh></v>
+<v t="zoomq.20261106120812.386"><vh>@auto DDS174.md</vh></v>
+<v t="zoomq.20261106120812.402"><vh>@auto DDS173.md</vh></v>
+<v t="zoomq.20261106120812.416"><vh>@auto DDS172.md</vh></v>
+<v t="zoomq.20261106120812.429"><vh>@auto DDS171.md</vh></v>
+<v t="zoomq.20261106120812.442"><vh>@auto DDS170.md</vh></v>
+<v t="zoomq.20261106120812.454"><vh>@auto DDS169.md</vh></v>
+<v t="zoomq.20261106120812.466"><vh>@auto DDS168.md</vh></v>
+<v t="zoomq.20261106120812.477"><vh>@auto DDS167.md</vh></v>
+<v t="zoomq.20261106120812.488"><vh>@auto DDS166.md</vh></v>
+<v t="zoomq.20261106120812.520"><vh>@auto DDS165.md</vh></v>
+<v t="zoomq.20261106120812.551"><vh>@auto DDS164.md</vh></v>
+<v t="zoomq.20261106120812.583"><vh>@auto DDS163.md</vh></v>
+<v t="zoomq.20261106120812.615"><vh>@auto DDS162.md</vh></v>
+<v t="zoomq.20261106120812.647"><vh>@auto DDS161.md</vh></v>
+<v t="zoomq.20261106120812.677"><vh>@auto DDS160.md</vh></v>
+<v t="zoomq.20261106120812.706"><vh>@auto DDS159.md</vh></v>
+<v t="zoomq.20261106120812.735"><vh>@auto DDS158.md</vh></v>
+<v t="zoomq.20261106120812.764"><vh>@auto DDS157.md</vh></v>
+<v t="zoomq.20261106120812.793"><vh>@auto DDS156.md</vh></v>
+<v t="zoomq.20261106120812.822"><vh>@auto DDS155.md</vh></v>
 </v>
-<v t="zoomq.20261015202805.851"><vh>DDS2021</vh>
-<v t="zoomq.20261015202805.852"><vh>@auto QPD112.md</vh></v>
-<v t="zoomq.20261015202805.899"><vh>@auto QPD111.md</vh></v>
-<v t="zoomq.20261015202805.945"><vh>@auto QPD110.md</vh></v>
-<v t="zoomq.20261015202805.991"><vh>@auto QPD109.md</vh></v>
-<v t="zoomq.20261015202805.1034"><vh>@auto QPD108.md</vh></v>
-<v t="zoomq.20261015202805.1076"><vh>@auto QPD107.md</vh></v>
-<v t="zoomq.20261015202805.1115"><vh>@auto QPD106.md</vh></v>
-<v t="zoomq.20261015202805.1154"><vh>@auto QPD105.md</vh></v>
-<v t="zoomq.20261015202805.1194"><vh>@auto QPD104.md</vh></v>
-<v t="zoomq.20261015202805.1226"><vh>@auto QPD103.md</vh></v>
-<v t="zoomq.20261015202805.1268"><vh>@auto QPD102.md</vh></v>
-<v t="zoomq.20261015202805.1301"><vh>@auto QPD101.md</vh></v>
-<v t="zoomq.20261015202805.1371"><vh>@auto QPD117.md</vh></v>
-<v t="zoomq.20261015202805.1423"><vh>@auto QPD116.md</vh></v>
-<v t="zoomq.20261015202805.1474"><vh>@auto QPD115.md</vh></v>
-<v t="zoomq.20261015202805.1525"><vh>@auto QPD114.md</vh></v>
-<v t="zoomq.20261015202805.1571"><vh>@auto QPD118.md</vh></v>
-<v t="zoomq.20261015202805.1625"><vh>@auto QPD113.md</vh></v>
-<v t="zoomq.20261015202805.1673"><vh>@auto DDS123.md</vh></v>
-<v t="zoomq.20261015202805.1711"><vh>@auto DDS122.md</vh></v>
-<v t="zoomq.20261015202805.1760"><vh>@auto DDS121.md</vh></v>
-<v t="zoomq.20261015202805.1809"><vh>@auto QPD120.md</vh></v>
-<v t="zoomq.20261015202805.1863"><vh>@auto QPD119.md</vh></v>
-<v t="zoomq.20261015202805.1915"><vh>@auto DDS137.md</vh></v>
-<v t="zoomq.20261015202805.1957"><vh>@auto DDS136.md</vh></v>
-<v t="zoomq.20261015202805.1998"><vh>@auto DDS135.md</vh></v>
-<v t="zoomq.20261015202805.2042"><vh>@auto DDS134.md</vh></v>
-<v t="zoomq.20261015202805.2086"><vh>@auto DDS133.md</vh></v>
-<v t="zoomq.20261015202805.2129"><vh>@auto DDS132.md</vh></v>
-<v t="zoomq.20261015202805.2172"><vh>@auto DDS131.md</vh></v>
-<v t="zoomq.20261015202805.2216"><vh>@auto DDS130.md</vh></v>
-<v t="zoomq.20261015202805.2260"><vh>@auto DDS129.md</vh></v>
-<v t="zoomq.20261015202805.2302"><vh>@auto DDS128.md</vh></v>
-<v t="zoomq.20261015202805.2343"><vh>@auto DDS127.md</vh></v>
-<v t="zoomq.20261015202805.2384"><vh>@auto DDS126.md</vh></v>
-<v t="zoomq.20261015202805.2426"><vh>@auto DDS125.md</vh></v>
-<v t="zoomq.20261015202805.2467"><vh>@auto DDS124.md</vh></v>
-<v t="zoomq.20261015202805.2507"><vh>@auto DDS154.md</vh></v>
-<v t="zoomq.20261015202805.2555"><vh>@auto DDS153.md</vh></v>
-<v t="zoomq.20261015202805.2601"><vh>@auto DDS152.md</vh></v>
-<v t="zoomq.20261015202805.2647"><vh>@auto DDS151.md</vh></v>
-<v t="zoomq.20261015202805.2693"><vh>@auto DDS150.md</vh></v>
-<v t="zoomq.20261015202805.2732"><vh>@auto DDS149.md</vh></v>
-<v t="zoomq.20261015202805.2769"><vh>@auto DDS148.md</vh></v>
-<v t="zoomq.20261015202805.2806"><vh>@auto DDS147.md</vh></v>
-<v t="zoomq.20261015202805.2842"><vh>@auto DDS145.md</vh></v>
-<v t="zoomq.20261015202805.2871"><vh>@auto DDS144.md</vh></v>
-<v t="zoomq.20261015202805.2899"><vh>@auto DDS142.md</vh></v>
-<v t="zoomq.20261015202805.2925"><vh>@auto DDS141.md</vh></v>
-<v t="zoomq.20261015202805.2966"><vh>@auto DDS140.md</vh></v>
-<v t="zoomq.20261015202805.3008"><vh>@auto DDS139.md</vh></v>
-<v t="zoomq.20261015202805.3050"><vh>@auto DDS138.md</vh></v>
+<v t="zoomq.20261106120812.851"><vh>DDS2021</vh>
+<v t="zoomq.20261106120812.852"><vh>@auto QPD112.md</vh></v>
+<v t="zoomq.20261106120812.899"><vh>@auto QPD111.md</vh></v>
+<v t="zoomq.20261106120812.945"><vh>@auto QPD110.md</vh></v>
+<v t="zoomq.20261106120812.991"><vh>@auto QPD109.md</vh></v>
+<v t="zoomq.20261106120812.1034"><vh>@auto QPD108.md</vh></v>
+<v t="zoomq.20261106120812.1076"><vh>@auto QPD107.md</vh></v>
+<v t="zoomq.20261106120812.1115"><vh>@auto QPD106.md</vh></v>
+<v t="zoomq.20261106120812.1154"><vh>@auto QPD105.md</vh></v>
+<v t="zoomq.20261106120812.1194"><vh>@auto QPD104.md</vh></v>
+<v t="zoomq.20261106120812.1226"><vh>@auto QPD103.md</vh></v>
+<v t="zoomq.20261106120812.1268"><vh>@auto QPD102.md</vh></v>
+<v t="zoomq.20261106120812.1301"><vh>@auto QPD101.md</vh></v>
+<v t="zoomq.20261106120812.1371"><vh>@auto QPD117.md</vh></v>
+<v t="zoomq.20261106120812.1423"><vh>@auto QPD116.md</vh></v>
+<v t="zoomq.20261106120812.1474"><vh>@auto QPD115.md</vh></v>
+<v t="zoomq.20261106120812.1525"><vh>@auto QPD114.md</vh></v>
+<v t="zoomq.20261106120812.1571"><vh>@auto QPD118.md</vh></v>
+<v t="zoomq.20261106120812.1625"><vh>@auto QPD113.md</vh></v>
+<v t="zoomq.20261106120812.1673"><vh>@auto DDS123.md</vh></v>
+<v t="zoomq.20261106120812.1711"><vh>@auto DDS122.md</vh></v>
+<v t="zoomq.20261106120812.1760"><vh>@auto DDS121.md</vh></v>
+<v t="zoomq.20261106120812.1809"><vh>@auto QPD120.md</vh></v>
+<v t="zoomq.20261106120812.1863"><vh>@auto QPD119.md</vh></v>
+<v t="zoomq.20261106120812.1915"><vh>@auto DDS137.md</vh></v>
+<v t="zoomq.20261106120812.1957"><vh>@auto DDS136.md</vh></v>
+<v t="zoomq.20261106120812.1998"><vh>@auto DDS135.md</vh></v>
+<v t="zoomq.20261106120812.2042"><vh>@auto DDS134.md</vh></v>
+<v t="zoomq.20261106120812.2086"><vh>@auto DDS133.md</vh></v>
+<v t="zoomq.20261106120812.2129"><vh>@auto DDS132.md</vh></v>
+<v t="zoomq.20261106120812.2172"><vh>@auto DDS131.md</vh></v>
+<v t="zoomq.20261106120812.2216"><vh>@auto DDS130.md</vh></v>
+<v t="zoomq.20261106120812.2260"><vh>@auto DDS129.md</vh></v>
+<v t="zoomq.20261106120812.2302"><vh>@auto DDS128.md</vh></v>
+<v t="zoomq.20261106120812.2343"><vh>@auto DDS127.md</vh></v>
+<v t="zoomq.20261106120812.2384"><vh>@auto DDS126.md</vh></v>
+<v t="zoomq.20261106120812.2426"><vh>@auto DDS125.md</vh></v>
+<v t="zoomq.20261106120812.2467"><vh>@auto DDS124.md</vh></v>
+<v t="zoomq.20261106120812.2507"><vh>@auto DDS154.md</vh></v>
+<v t="zoomq.20261106120812.2555"><vh>@auto DDS153.md</vh></v>
+<v t="zoomq.20261106120812.2601"><vh>@auto DDS152.md</vh></v>
+<v t="zoomq.20261106120812.2647"><vh>@auto DDS151.md</vh></v>
+<v t="zoomq.20261106120812.2693"><vh>@auto DDS150.md</vh></v>
+<v t="zoomq.20261106120812.2732"><vh>@auto DDS149.md</vh></v>
+<v t="zoomq.20261106120812.2769"><vh>@auto DDS148.md</vh></v>
+<v t="zoomq.20261106120812.2806"><vh>@auto DDS147.md</vh></v>
+<v t="zoomq.20261106120812.2842"><vh>@auto DDS145.md</vh></v>
+<v t="zoomq.20261106120812.2871"><vh>@auto DDS144.md</vh></v>
+<v t="zoomq.20261106120812.2899"><vh>@auto DDS142.md</vh></v>
+<v t="zoomq.20261106120812.2925"><vh>@auto DDS141.md</vh></v>
+<v t="zoomq.20261106120812.2966"><vh>@auto DDS140.md</vh></v>
+<v t="zoomq.20261106120812.3008"><vh>@auto DDS139.md</vh></v>
+<v t="zoomq.20261106120812.3050"><vh>@auto DDS138.md</vh></v>
 </v>
-<v t="zoomq.20261015202805.3092"><vh>@auto DDS146.md</vh></v>
-<v t="zoomq.20261015202805.3126"><vh>@auto DDS4HLB.md</vh></v>
-<v t="zoomq.20261015202805.3140"><vh>@auto NFT101.md</vh></v>
-<v t="zoomq.20261015202805.3177"><vh>@auto DDS2HLB.md</vh></v>
-<v t="zoomq.20261015202805.3191"><vh>@auto DDS2BC.md</vh></v>
-<v t="zoomq.20261015202805.3225"><vh>@auto DDS4HLF.md</vh></v>
-<v t="zoomq.20261015202805.3246"><vh>@auto QCS21w19.md</vh></v>
-<v t="zoomq.20261015202805.3265"><vh>@auto QCS21w11.md</vh></v>
-<v t="zoomq.20261015202805.3287"><vh>@auto QCS21w10.md</vh></v>
-<v t="zoomq.20261015202805.3318"><vh>@auto QCS21w4.md</vh></v>
+<v t="zoomq.20261106120812.3092"><vh>@auto DDS146.md</vh></v>
+<v t="zoomq.20261106120812.3126"><vh>@auto DDS4HLB.md</vh></v>
+<v t="zoomq.20261106120812.3140"><vh>@auto NFT101.md</vh></v>
+<v t="zoomq.20261106120812.3177"><vh>@auto DDS2HLB.md</vh></v>
+<v t="zoomq.20261106120812.3191"><vh>@auto DDS2BC.md</vh></v>
+<v t="zoomq.20261106120812.3225"><vh>@auto DDS4HLF.md</vh></v>
+<v t="zoomq.20261106120812.3246"><vh>@auto QCS21w19.md</vh></v>
+<v t="zoomq.20261106120812.3265"><vh>@auto QCS21w11.md</vh></v>
+<v t="zoomq.20261106120812.3287"><vh>@auto QCS21w10.md</vh></v>
+<v t="zoomq.20261106120812.3318"><vh>@auto QCS21w4.md</vh></v>
 </v>
 </v>
 <v t="zoomq.20181201101950.1"><vh>Recovered Nodes</vh>
@@ -1153,7 +1154,7 @@ exit  0
 </t>
 <t tx="zoomq.20250515211657.1">@path public
 </t>
-<t tx="zoomq.20261015202720.1">@path pandoc/QPythoniCamp
+<t tx="zoomq.20261106120704.1">@path pandoc
 
 ![可变参数](https://ipic.zoomquiet.top/2022-06-22-%E5%8F%AF%E5%8F%98%E5%8F%82%E6%95%B0%E7%90%86%E8%A7%A3.jpeg)
 
@@ -1183,7 +1184,10 @@ while noGuess:
         print "猜对了\(^o^)/下次再来玩!"
         break
 </t>
-<t tx="zoomq.20261015202805.1">@path pandoc/QUSEIT.com
+<t tx="zoomq.20261106120724.1">@path pandoc
+
+</t>
+<t tx="zoomq.20261106120812.1">@path pandoc
 
 
 |&gt; 211024 随时可交接
@@ -1476,11 +1480,8 @@ https://git.code.tencent.com/presto/README/issues/6
 
 
 </t>
-<t tx="zoomq.20261015202805.2">2022 ~ intra. meeting</t>
-<t tx="zoomq.20261015202805.851">2021 ~ intra. meeting
-</t>
-<t tx="zoomq.20261015202847.1">@path pandoc
-
+<t tx="zoomq.20261106120812.2">2022 ~ intra. meeting</t>
+<t tx="zoomq.20261106120812.851">2021 ~ intra. meeting
 </t>
 </tnodes>
 </leo_file>

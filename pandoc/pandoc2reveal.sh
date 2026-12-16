@@ -64,6 +64,21 @@ echo "got draft <-- $MD"
 echo "exp. revealjs slides -> $SLIDES"
 #exit  0
 
+# pandoc 3.x 默认模板从 revealjs/dist/plugin/ 读取插件;
+# reveal.js 5.x 插件在 revealjs/plugin/<name>/, 6.x 原生已有 dist/plugin/.
+# 仅当目标缺失且旧版源码存在时才建兼容软链, 不覆盖新版本自带文件。
+for base in . "$AIMP"; do
+    [ -d "$base/revealjs/dist" ] || continue
+    pdir="$base/revealjs/dist/plugin"
+    for name in notes search zoom; do
+        [ -e "$pdir/$name.js" ] && continue
+        src="$base/revealjs/plugin/$name/$name.js"
+        [ -f "$src" ] || continue
+        mkdir -p "$pdir"
+        ln -s "../../plugin/$name/$name.js" "$pdir/$name.js"
+    done
+done
+
 echo "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
 # 构建 pandoc 命令字符串，使用多行定义
 cmd="pandoc \"$MD\" \
